@@ -1,0 +1,29 @@
+{
+  "name": "euinfer-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and CLI helper for euinfer.stream — calibrated European BF16 Qwen3 FLOP Testnet inference fleet.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "euinfer-mcp": "./bin/euinfer-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/euinfer-stream/euinfer-mcp.git"
+  },
+  "homepage": "https://euinfer.stream",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "flop",
+    "flop-network",
+    "qwen3",
+    "inference",
+    "bf16",
+    "openai-proxy",
+    "litellm"
+  ]
+}
